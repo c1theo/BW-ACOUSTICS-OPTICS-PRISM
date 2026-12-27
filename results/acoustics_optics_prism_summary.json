@@ -1,0 +1,715 @@
+{
+  "benchmark": "BW-ACOUSTICS-OPTICS-PRISM",
+  "method": "OP-22B-Mondrian",
+  "n_disciplines": 6,
+  "n_train_per_disc": 90,
+  "n_cal_per_disc": 40,
+  "n_test_per_disc": 60,
+  "total_unseen_test_cases_per_model": 360,
+  "total_evaluations": 2880,
+  "runtime_seconds": 139.7950740000233,
+  "cloud_spend_usd": 0.0,
+  "live_corruption_max_drift": 0.0,
+  "physics_verification": {
+    "Burgers_Acoustic_Shock": {
+      "y_hf": 0.806204107350652,
+      "y_coarse": 0.8325861814948449,
+      "coarse_err_pct": 3.272381510296405,
+      "conservation_err": 5.909953082472441e-12,
+      "hf_ms": 67.2791000106372,
+      "passed_1e8": true,
+      "diag": {
+        "sigma_end": 0.6485488212912031,
+        "Gamma": 22.0975458177177,
+        "ediss_err": 5.909953082472441e-12
+      }
+    },
+    "VibroAcoustic_Plate_TL": {
+      "y_hf": 44.883352755307975,
+      "y_coarse": 31.37796041692258,
+      "coarse_err_pct": 30.0899810493507,
+      "conservation_err": 8.089529441448088e-12,
+      "hf_ms": 7.178100000601262,
+      "passed_1e8": true,
+      "diag": {
+        "f_min_Hz": 500.0
+      }
+    },
+    "Bragg_Mirror_Abeles_Refl": {
+      "y_hf": 24.785528501249896,
+      "y_coarse": 22.22674357051861,
+      "coarse_err_pct": 10.323705345247125,
+      "conservation_err": 7.771561172376096e-15,
+      "hf_ms": 20.428699965123087,
+      "passed_1e8": true,
+      "diag": {
+        "N_pairs": 8
+      }
+    },
+    "Optical_NLSE_Kerr_Pulse": {
+      "y_hf": 1.1049942908195896,
+      "y_coarse": 0.8732045315080277,
+      "coarse_err_pct": 20.97655718561588,
+      "conservation_err": 4.642883300090881e-13,
+      "hf_ms": 78.7521000020206,
+      "passed_1e8": true,
+      "diag": {
+        "N_sol": 0.795989949685296,
+        "z_norm": 0.625,
+        "l2_err": 1.432187701781109e-14,
+        "ham_err": 4.642883300090881e-13
+      }
+    },
+    "RayleighLamb_NDT_GroupVel": {
+      "y_hf": 4483.166146441776,
+      "y_coarse": 5218.535759042912,
+      "coarse_err_pct": 16.402907868689827,
+      "conservation_err": 6.560352160895483e-11,
+      "hf_ms": 1.1032000184059143,
+      "passed_1e8": true,
+      "diag": {
+        "c_p_ms": 5011.984977378589,
+        "c_p0_ms": 5218.535759042912
+      }
+    },
+    "Helmholtz_Muffler_Atten": {
+      "y_hf": 8.073934716265057,
+      "y_coarse": 10.798264078127062,
+      "coarse_err_pct": 33.74227632004261,
+      "conservation_err": 6.661338147750939e-16,
+      "hf_ms": 7.75170000270009,
+      "passed_1e8": true,
+      "diag": {
+        "f_min_Hz": 292.72727272727275
+      }
+    }
+  },
+  "macro_leaderboard": {
+    "BW_ACOUSTICS_OPTICS_PRISM": {
+      "macro_nrmse": 0.0711762564525598,
+      "macro_mape_pct": 1.2983003535758288,
+      "pooled_p95_pct": 5.666083383449578,
+      "global_safe_cov_pct": 95.0,
+      "macro_over_design_pct": 1.892333059999591,
+      "macro_safe_gap_pct": 2.325685521622336,
+      "macro_mean_viol_pct": 0.06139919791532387
+    },
+    "Abl_NoConformalSafety": {
+      "macro_nrmse": 0.0711762564525598,
+      "macro_mape_pct": 1.2983003535758288,
+      "pooled_p95_pct": 5.666083383449578,
+      "global_safe_cov_pct": 55.00000000000001,
+      "macro_over_design_pct": 0.0,
+      "macro_safe_gap_pct": 1.2983003535758288,
+      "macro_mean_viol_pct": 0.47154267129512695
+    },
+    "Abl_NoPhysicsAnchor": {
+      "macro_nrmse": 0.1617098816415758,
+      "macro_mape_pct": 4.423070300956825,
+      "pooled_p95_pct": 17.867764490605158,
+      "global_safe_cov_pct": 94.44444444444444,
+      "macro_over_design_pct": 8.508116205929484,
+      "macro_safe_gap_pct": 9.202324138519002,
+      "macro_mean_viol_pct": 0.1207374849984315
+    },
+    "GPR_Mat52": {
+      "macro_nrmse": 0.14991654054071343,
+      "macro_mape_pct": 3.754360106072919,
+      "pooled_p95_pct": 14.983244701698615,
+      "global_safe_cov_pct": 96.94444444444444,
+      "macro_over_design_pct": 7.595442834821993,
+      "macro_safe_gap_pct": 8.483505726407788,
+      "macro_mean_viol_pct": 0.1084149501831262
+    },
+    "CatBoost_Direct": {
+      "macro_nrmse": 0.2845733516705306,
+      "macro_mape_pct": 7.958183238322379,
+      "pooled_p95_pct": 29.358768294763514,
+      "global_safe_cov_pct": 97.22222222222221,
+      "macro_over_design_pct": 19.9464971840461,
+      "macro_safe_gap_pct": 21.326093789464238,
+      "macro_mean_viol_pct": 0.2622847527117179
+    },
+    "LightGBM_Direct": {
+      "macro_nrmse": 0.36586047132599814,
+      "macro_mape_pct": 10.80043805430424,
+      "pooled_p95_pct": 33.623702491827956,
+      "global_safe_cov_pct": 94.16666666666667,
+      "macro_over_design_pct": 22.686179409723998,
+      "macro_safe_gap_pct": 24.34591016701069,
+      "macro_mean_viol_pct": 0.34862073371480606
+    },
+    "MLP_Direct": {
+      "macro_nrmse": 1.6306060112271323,
+      "macro_mape_pct": 30.998896857278567,
+      "pooled_p95_pct": 124.37098325657546,
+      "global_safe_cov_pct": 95.27777777777777,
+      "macro_over_design_pct": 39.819506005977004,
+      "macro_safe_gap_pct": 38.1891619923017,
+      "macro_mean_viol_pct": 0.9324303903797043
+    },
+    "Coarse_Wave_Only": {
+      "macro_nrmse": 1.044451398646917,
+      "macro_mape_pct": 27.343569348671302,
+      "pooled_p95_pct": 106.05039667505503,
+      "global_safe_cov_pct": 96.94444444444444,
+      "macro_over_design_pct": 64.83105759888576,
+      "macro_safe_gap_pct": 63.64838854953484,
+      "macro_mean_viol_pct": 0.33151554253867094
+    }
+  },
+  "per_discipline": {
+    "Burgers_Acoustic_Shock": {
+      "BW_ACOUSTICS_OPTICS_PRISM": {
+        "nrmse": 0.003922460082677225,
+        "mape_pct": 0.11395626029918932,
+        "p95_pct": 0.3133089658511631,
+        "safe_cov_pct": 100.0,
+        "over_design_pct": 0.3547408201347447,
+        "safe_gap_pct": 0.3458143392524223,
+        "mean_viol_pct": 0.0
+      },
+      "Abl_NoConformalSafety": {
+        "nrmse": 0.003922460082677225,
+        "mape_pct": 0.11395626029918932,
+        "p95_pct": 0.3133089658511631,
+        "safe_cov_pct": 48.333333333333336,
+        "over_design_pct": 0.0,
+        "safe_gap_pct": 0.11395626029918932,
+        "mean_viol_pct": 0.06143998855907707
+      },
+      "Abl_NoPhysicsAnchor": {
+        "nrmse": 0.05014668710027135,
+        "mape_pct": 1.8166893012125551,
+        "p95_pct": 6.1353816561247605,
+        "safe_cov_pct": 91.66666666666666,
+        "over_design_pct": 3.505117805034131,
+        "safe_gap_pct": 3.2464151091577507,
+        "mean_viol_pct": 0.15968960222557113
+      },
+      "GPR_Mat52": {
+        "nrmse": 0.05363562368633737,
+        "mape_pct": 1.8580367816193863,
+        "p95_pct": 6.155559631929957,
+        "safe_cov_pct": 93.33333333333333,
+        "over_design_pct": 3.805174038988804,
+        "safe_gap_pct": 3.422537605319304,
+        "mean_viol_pct": 0.12333390054720056
+      },
+      "CatBoost_Direct": {
+        "nrmse": 0.20916345952954687,
+        "mape_pct": 11.406804025921497,
+        "p95_pct": 38.91183861706416,
+        "safe_cov_pct": 96.66666666666667,
+        "over_design_pct": 20.540405925138124,
+        "safe_gap_pct": 23.226713269872008,
+        "mean_viol_pct": 0.1633965727603731
+      },
+      "LightGBM_Direct": {
+        "nrmse": 0.28750650924238075,
+        "mape_pct": 17.61770112326482,
+        "p95_pct": 58.50911428972949,
+        "safe_cov_pct": 90.0,
+        "over_design_pct": 28.17169518992261,
+        "safe_gap_pct": 30.889262271176595,
+        "mean_viol_pct": 0.3694289884295391
+      },
+      "MLP_Direct": {
+        "nrmse": 0.22377638384851217,
+        "mape_pct": 11.16385518950467,
+        "p95_pct": 27.2255610526624,
+        "safe_cov_pct": 98.33333333333333,
+        "over_design_pct": 29.37088601671043,
+        "safe_gap_pct": 30.224700535621867,
+        "mean_viol_pct": 0.08528097864820722
+      },
+      "Coarse_Wave_Only": {
+        "nrmse": 0.33993415753477463,
+        "mape_pct": 10.784845647519466,
+        "p95_pct": 37.372724914528334,
+        "safe_cov_pct": 100.0,
+        "over_design_pct": 31.622164393976522,
+        "safe_gap_pct": 44.84904885689531,
+        "mean_viol_pct": 0.0
+      }
+    },
+    "VibroAcoustic_Plate_TL": {
+      "BW_ACOUSTICS_OPTICS_PRISM": {
+        "nrmse": 0.008735215462629276,
+        "mape_pct": 0.04658368822460184,
+        "p95_pct": 0.09479572141390802,
+        "safe_cov_pct": 95.0,
+        "over_design_pct": 0.08458933600569551,
+        "safe_gap_pct": 0.0928701766297038,
+        "mean_viol_pct": 0.014617229105497263
+      },
+      "Abl_NoConformalSafety": {
+        "nrmse": 0.008735215462629276,
+        "mape_pct": 0.04658368822460184,
+        "p95_pct": 0.09479572141390802,
+        "safe_cov_pct": 48.333333333333336,
+        "over_design_pct": 0.0,
+        "safe_gap_pct": 0.04658368822460184,
+        "mean_viol_pct": 0.03378623066023947
+      },
+      "Abl_NoPhysicsAnchor": {
+        "nrmse": 0.02079598872312911,
+        "mape_pct": 0.17897736025392974,
+        "p95_pct": 0.543905567532265,
+        "safe_cov_pct": 95.0,
+        "over_design_pct": 0.5292249769239302,
+        "safe_gap_pct": 0.5723855237681333,
+        "mean_viol_pct": 0.009477862639298236
+      },
+      "GPR_Mat52": {
+        "nrmse": 0.021630406637298812,
+        "mape_pct": 0.18833777887138692,
+        "p95_pct": 0.5486896930948112,
+        "safe_cov_pct": 98.33333333333333,
+        "over_design_pct": 0.648618672959654,
+        "safe_gap_pct": 0.6820687495400828,
+        "mean_viol_pct": 0.006172317776589975
+      },
+      "CatBoost_Direct": {
+        "nrmse": 0.2796214275806615,
+        "mape_pct": 2.316998252997612,
+        "p95_pct": 7.019001074330141,
+        "safe_cov_pct": 93.33333333333333,
+        "over_design_pct": 5.871403244811958,
+        "safe_gap_pct": 6.2419865341887215,
+        "mean_viol_pct": 0.36561593406592163
+      },
+      "LightGBM_Direct": {
+        "nrmse": 0.3576822472524234,
+        "mape_pct": 3.229382612370044,
+        "p95_pct": 9.741478391255722,
+        "safe_cov_pct": 96.66666666666667,
+        "over_design_pct": 9.190120121248786,
+        "safe_gap_pct": 9.748742661609041,
+        "mean_viol_pct": 0.16424750135208557
+      },
+      "MLP_Direct": {
+        "nrmse": 3.8648927814506036,
+        "mape_pct": 27.32396043343862,
+        "p95_pct": 71.0153257794259,
+        "safe_cov_pct": 95.0,
+        "over_design_pct": 42.33862189480993,
+        "safe_gap_pct": 40.83020403150919,
+        "mean_viol_pct": 1.4408135365312407
+      },
+      "Coarse_Wave_Only": {
+        "nrmse": 2.8509326416594525,
+        "mape_pct": 30.46959691118317,
+        "p95_pct": 36.76023431138217,
+        "safe_cov_pct": 100.0,
+        "over_design_pct": 24.332571466320747,
+        "safe_gap_pct": 47.388131933590415,
+        "mean_viol_pct": 0.0
+      }
+    },
+    "Bragg_Mirror_Abeles_Refl": {
+      "BW_ACOUSTICS_OPTICS_PRISM": {
+        "nrmse": 0.01287022474720339,
+        "mape_pct": 0.22650001787120075,
+        "p95_pct": 0.8071854600763841,
+        "safe_cov_pct": 91.66666666666666,
+        "over_design_pct": 0.3766715466435144,
+        "safe_gap_pct": 0.4606098385954437,
+        "mean_viol_pct": 0.03528043788569451
+      },
+      "Abl_NoConformalSafety": {
+        "nrmse": 0.01287022474720339,
+        "mape_pct": 0.22650001787120075,
+        "p95_pct": 0.8071854600763841,
+        "safe_cov_pct": 43.333333333333336,
+        "over_design_pct": 0.0,
+        "safe_gap_pct": 0.22650001787120075,
+        "mean_viol_pct": 0.10637454720552883
+      },
+      "Abl_NoPhysicsAnchor": {
+        "nrmse": 0.12095567729708119,
+        "mape_pct": 3.1341047476352064,
+        "p95_pct": 7.181912161146776,
+        "safe_cov_pct": 95.0,
+        "over_design_pct": 7.591466724797093,
+        "safe_gap_pct": 7.095337067057435,
+        "mean_viol_pct": 0.08874196523296761
+      },
+      "GPR_Mat52": {
+        "nrmse": 0.12529581740840098,
+        "mape_pct": 3.1468536051518745,
+        "p95_pct": 7.005841070719772,
+        "safe_cov_pct": 96.66666666666667,
+        "over_design_pct": 7.306898645525398,
+        "safe_gap_pct": 6.876895784725343,
+        "mean_viol_pct": 0.08123002640038159
+      },
+      "CatBoost_Direct": {
+        "nrmse": 0.20204283374916468,
+        "mape_pct": 4.2042619709082265,
+        "p95_pct": 9.767533119750862,
+        "safe_cov_pct": 98.33333333333333,
+        "over_design_pct": 9.761470717694625,
+        "safe_gap_pct": 9.82716801531199,
+        "mean_viol_pct": 0.27847624891814304
+      },
+      "LightGBM_Direct": {
+        "nrmse": 0.2416772839295813,
+        "mape_pct": 5.442784505285292,
+        "p95_pct": 14.019603652485843,
+        "safe_cov_pct": 95.0,
+        "over_design_pct": 9.989396922859724,
+        "safe_gap_pct": 9.83812814662277,
+        "mean_viol_pct": 0.324231013879253
+      },
+      "MLP_Direct": {
+        "nrmse": 1.0858291606108035,
+        "mape_pct": 23.793870396523822,
+        "p95_pct": 60.08758016668343,
+        "safe_cov_pct": 93.33333333333333,
+        "over_design_pct": 33.22524446844052,
+        "safe_gap_pct": 32.93365653647323,
+        "mean_viol_pct": 0.9292796159734147
+      },
+      "Coarse_Wave_Only": {
+        "nrmse": 0.3172093877646796,
+        "mape_pct": 9.176444731400016,
+        "p95_pct": 19.282156930533827,
+        "safe_cov_pct": 100.0,
+        "over_design_pct": 14.412221870929484,
+        "safe_gap_pct": 21.82567270946141,
+        "mean_viol_pct": 0.0
+      }
+    },
+    "Optical_NLSE_Kerr_Pulse": {
+      "BW_ACOUSTICS_OPTICS_PRISM": {
+        "nrmse": 0.015604969376772557,
+        "mape_pct": 0.2013199116621419,
+        "p95_pct": 0.5943544355791903,
+        "safe_cov_pct": 98.33333333333333,
+        "over_design_pct": 0.4047751101820226,
+        "safe_gap_pct": 0.5429024219408075,
+        "mean_viol_pct": 0.030815219465697763
+      },
+      "Abl_NoConformalSafety": {
+        "nrmse": 0.015604969376772557,
+        "mape_pct": 0.2013199116621419,
+        "p95_pct": 0.5943544355791903,
+        "safe_cov_pct": 70.0,
+        "over_design_pct": 0.0,
+        "safe_gap_pct": 0.2013199116621419,
+        "mean_viol_pct": 0.06271740751796208
+      },
+      "Abl_NoPhysicsAnchor": {
+        "nrmse": 0.04690882506651384,
+        "mape_pct": 1.2545120791373507,
+        "p95_pct": 3.082847134144364,
+        "safe_cov_pct": 100.0,
+        "over_design_pct": 3.974601482967726,
+        "safe_gap_pct": 4.53421145642543,
+        "mean_viol_pct": 0.0
+      },
+      "GPR_Mat52": {
+        "nrmse": 0.046637304502432655,
+        "mape_pct": 1.2573099553634364,
+        "p95_pct": 2.980272571210421,
+        "safe_cov_pct": 98.33333333333333,
+        "over_design_pct": 2.409009573894073,
+        "safe_gap_pct": 2.9647330850536413,
+        "mean_viol_pct": 0.004281007445592114
+      },
+      "CatBoost_Direct": {
+        "nrmse": 0.2171877595990208,
+        "mape_pct": 6.855557486261084,
+        "p95_pct": 29.22347200958979,
+        "safe_cov_pct": 100.0,
+        "over_design_pct": 26.999747964706938,
+        "safe_gap_pct": 29.58848505612051,
+        "mean_viol_pct": 0.0
+      },
+      "LightGBM_Direct": {
+        "nrmse": 0.3490821469962259,
+        "mape_pct": 11.55021625539754,
+        "p95_pct": 34.86267848003006,
+        "safe_cov_pct": 93.33333333333333,
+        "over_design_pct": 27.454419815485576,
+        "safe_gap_pct": 29.8113166053726,
+        "mean_viol_pct": 0.24982195860539197
+      },
+      "MLP_Direct": {
+        "nrmse": 0.21268248941139767,
+        "mape_pct": 7.23023055816967,
+        "p95_pct": 15.930998928144897,
+        "safe_cov_pct": 98.33333333333333,
+        "over_design_pct": 21.535981759172053,
+        "safe_gap_pct": 22.311428433118248,
+        "mean_viol_pct": 0.10139846219693527
+      },
+      "Coarse_Wave_Only": {
+        "nrmse": 0.8033109933057125,
+        "mape_pct": 26.903617988409266,
+        "p95_pct": 55.66772511299219,
+        "safe_cov_pct": 100.0,
+        "over_design_pct": 200.4766469949808,
+        "safe_gap_pct": 180.75920519295713,
+        "mean_viol_pct": 0.0
+      }
+    },
+    "RayleighLamb_NDT_GroupVel": {
+      "BW_ACOUSTICS_OPTICS_PRISM": {
+        "nrmse": 0.023918372864523727,
+        "mape_pct": 1.0571132905838825,
+        "p95_pct": 4.257860683584908,
+        "safe_cov_pct": 93.33333333333333,
+        "over_design_pct": 2.400858734426914,
+        "safe_gap_pct": 2.291651855047566,
+        "mean_viol_pct": 0.07256236410601132
+      },
+      "Abl_NoConformalSafety": {
+        "nrmse": 0.023918372864523727,
+        "mape_pct": 1.0571132905838825,
+        "p95_pct": 4.257860683584908,
+        "safe_cov_pct": 60.0,
+        "over_design_pct": 0.0,
+        "safe_gap_pct": 1.0571132905838825,
+        "mean_viol_pct": 0.6623104387656981
+      },
+      "Abl_NoPhysicsAnchor": {
+        "nrmse": 0.30333639340268614,
+        "mape_pct": 12.138608179059297,
+        "p95_pct": 39.56823806188441,
+        "safe_cov_pct": 93.33333333333333,
+        "over_design_pct": 27.389203301221865,
+        "safe_gap_pct": 27.631924027996174,
+        "mean_viol_pct": 0.29950126424961876
+      },
+      "GPR_Mat52": {
+        "nrmse": 0.22462122720979907,
+        "mape_pct": 8.180616367146907,
+        "p95_pct": 29.290983480565885,
+        "safe_cov_pct": 95.0,
+        "over_design_pct": 21.351314728732735,
+        "safe_gap_pct": 23.071129495487337,
+        "mean_viol_pct": 0.43547244892899295
+      },
+      "CatBoost_Direct": {
+        "nrmse": 0.3354168414845251,
+        "mape_pct": 12.63321613719969,
+        "p95_pct": 41.95990857629138,
+        "safe_cov_pct": 98.33333333333333,
+        "over_design_pct": 41.6080784690951,
+        "safe_gap_pct": 40.5321345244264,
+        "mean_viol_pct": 0.1421364659653428
+      },
+      "LightGBM_Direct": {
+        "nrmse": 0.4180529335906971,
+        "mape_pct": 13.917941872005105,
+        "p95_pct": 34.97646611608985,
+        "safe_cov_pct": 96.66666666666667,
+        "over_design_pct": 45.48877688226524,
+        "safe_gap_pct": 45.568036643805605,
+        "mean_viol_pct": 0.24936707859674734
+      },
+      "MLP_Direct": {
+        "nrmse": 3.08804316765282,
+        "mape_pct": 93.37527167814311,
+        "p95_pct": 280.0211386136128,
+        "safe_cov_pct": 93.33333333333333,
+        "over_design_pct": 73.10590878978388,
+        "safe_gap_pct": 61.18706958700635,
+        "mean_viol_pct": 1.3291091615922421
+      },
+      "Coarse_Wave_Only": {
+        "nrmse": 0.9667216771063633,
+        "mape_pct": 47.47771310922656,
+        "p95_pct": 180.5316290144103,
+        "safe_cov_pct": 90.0,
+        "over_design_pct": 62.66159845880871,
+        "safe_gap_pct": 46.0145715706084,
+        "mean_viol_pct": 0.5401961375487584
+      }
+    },
+    "Helmholtz_Muffler_Atten": {
+      "BW_ACOUSTICS_OPTICS_PRISM": {
+        "nrmse": 0.36200629618155267,
+        "mape_pct": 6.144328952813957,
+        "p95_pct": 26.40441302877506,
+        "safe_cov_pct": 91.66666666666666,
+        "over_design_pct": 7.732362812604654,
+        "safe_gap_pct": 10.220264498268076,
+        "mean_viol_pct": 0.21511993692904233
+      },
+      "Abl_NoConformalSafety": {
+        "nrmse": 0.36200629618155267,
+        "mape_pct": 6.144328952813957,
+        "p95_pct": 26.40441302877506,
+        "safe_cov_pct": 60.0,
+        "over_design_pct": 0.0,
+        "safe_gap_pct": 6.144328952813957,
+        "mean_viol_pct": 1.902627415062256
+      },
+      "Abl_NoPhysicsAnchor": {
+        "nrmse": 0.4281157182597731,
+        "mape_pct": 8.015530138442601,
+        "p95_pct": 30.39850239026847,
+        "safe_cov_pct": 91.66666666666666,
+        "over_design_pct": 8.059082944632172,
+        "safe_gap_pct": 12.133671646709075,
+        "mean_viol_pct": 0.16701421564313326
+      },
+      "GPR_Mat52": {
+        "nrmse": 0.42767886380001174,
+        "mape_pct": 7.895006148284519,
+        "p95_pct": 31.247466671592882,
+        "safe_cov_pct": 100.0,
+        "over_design_pct": 10.051641348831291,
+        "safe_gap_pct": 13.88366963832102,
+        "mean_viol_pct": 0.0
+      },
+      "CatBoost_Direct": {
+        "nrmse": 0.46400778808026477,
+        "mape_pct": 10.332261556646152,
+        "p95_pct": 37.84663528459563,
+        "safe_cov_pct": 96.66666666666667,
+        "over_design_pct": 14.897876782829844,
+        "safe_gap_pct": 18.540075336865808,
+        "mean_viol_pct": 0.6240832945605268
+      },
+      "LightGBM_Direct": {
+        "nrmse": 0.5411617069446802,
+        "mape_pct": 13.044601957502636,
+        "p95_pct": 41.0982662555113,
+        "safe_cov_pct": 93.33333333333333,
+        "over_design_pct": 15.822667526562029,
+        "safe_gap_pct": 20.219974673477523,
+        "mean_viol_pct": 0.7346278614258194
+      },
+      "MLP_Direct": {
+        "nrmse": 1.3084120843886573,
+        "mape_pct": 23.106192887891538,
+        "p95_pct": 71.13395523497802,
+        "safe_cov_pct": 93.33333333333333,
+        "over_design_pct": 39.34039310694514,
+        "safe_gap_pct": 41.64791283008133,
+        "mean_viol_pct": 1.7087005873361854
+      },
+      "Coarse_Wave_Only": {
+        "nrmse": 0.9885995345105205,
+        "mape_pct": 39.24919770428934,
+        "p95_pct": 155.48826596354849,
+        "safe_cov_pct": 91.66666666666666,
+        "over_design_pct": 55.48114240829837,
+        "safe_gap_pct": 41.05370103369637,
+        "mean_viol_pct": 1.4488971176832672
+      }
+    }
+  },
+  "wilcoxon_360_two_sided": {
+    "Abl_NoPhysicsAnchor": {
+      "p_rel_err": 2.5775372404147323e-44,
+      "p_over_design": 3.4035042429442377e-54,
+      "p_safe_gap": 1.174042535349012e-50,
+      "prism_better_err": true,
+      "prism_better_od": true,
+      "prism_better_gap": true
+    },
+    "GPR_Mat52": {
+      "p_rel_err": 4.866184695300069e-41,
+      "p_over_design": 4.6335370121774556e-59,
+      "p_safe_gap": 2.358904460728946e-55,
+      "prism_better_err": true,
+      "prism_better_od": true,
+      "prism_better_gap": true
+    },
+    "CatBoost_Direct": {
+      "p_rel_err": 1.1235484370573372e-55,
+      "p_over_design": 9.472033417263054e-61,
+      "p_safe_gap": 3.4499631499747675e-60,
+      "prism_better_err": true,
+      "prism_better_od": true,
+      "prism_better_gap": true
+    },
+    "LightGBM_Direct": {
+      "p_rel_err": 1.3150352059399846e-57,
+      "p_over_design": 9.390475482520588e-61,
+      "p_safe_gap": 5.538715199771027e-60,
+      "prism_better_err": true,
+      "prism_better_od": true,
+      "prism_better_gap": true
+    },
+    "MLP_Direct": {
+      "p_rel_err": 2.910710753309998e-58,
+      "p_over_design": 9.360864076828053e-61,
+      "p_safe_gap": 1.1112670895217946e-60,
+      "prism_better_err": true,
+      "prism_better_od": true,
+      "prism_better_gap": true
+    },
+    "Coarse_Wave_Only": {
+      "p_rel_err": 1.8799582996068518e-57,
+      "p_over_design": 9.369082487574334e-61,
+      "p_safe_gap": 1.1489951180710152e-60,
+      "prism_better_err": true,
+      "prism_better_od": true,
+      "prism_better_gap": true
+    }
+  },
+  "learned_stack_weights": {
+    "Burgers_Acoustic_Shock": {
+      "ARD-GPR": 0.7982550096381752,
+      "Iso-GPR": 0.20174499036182492,
+      "LightGBM": 1.5080957045456193e-17,
+      "CatBoost": 2.0242094661233562e-17,
+      "Ridge": 6.156998090105149e-18,
+      "Const-Prior": 0.0
+    },
+    "VibroAcoustic_Plate_TL": {
+      "ARD-GPR": 0.9741292017130477,
+      "Iso-GPR": 0.025870798286952268,
+      "LightGBM": 0.0,
+      "CatBoost": 0.0,
+      "Ridge": 2.1268346551372627e-17,
+      "Const-Prior": 1.2318503994748058e-17
+    },
+    "Bragg_Mirror_Abeles_Refl": {
+      "ARD-GPR": 0.9999999999999998,
+      "Iso-GPR": 1.1102230246251568e-16,
+      "LightGBM": 5.2262597966698036e-18,
+      "CatBoost": 5.1067768599864447e-17,
+      "Ridge": 2.651647881551563e-18,
+      "Const-Prior": 9.979616253625277e-17
+    },
+    "Optical_NLSE_Kerr_Pulse": {
+      "ARD-GPR": 0.9538731999359422,
+      "Iso-GPR": 0.0456044323947928,
+      "LightGBM": 0.000522367669265041,
+      "CatBoost": 7.5981764070709e-19,
+      "Ridge": 0.0,
+      "Const-Prior": 0.0
+    },
+    "RayleighLamb_NDT_GroupVel": {
+      "ARD-GPR": 0.774507498319323,
+      "Iso-GPR": 4.4239469608013496e-17,
+      "LightGBM": 0.10147022027758706,
+      "CatBoost": 0.066449781743126,
+      "Ridge": 0.057572499659964076,
+      "Const-Prior": 0.0
+    },
+    "Helmholtz_Muffler_Atten": {
+      "ARD-GPR": 0.6546370264012663,
+      "Iso-GPR": 0.17976823042598186,
+      "LightGBM": 0.0,
+      "CatBoost": 0.1655947431727519,
+      "Ridge": 1.6950316565587495e-18,
+      "Const-Prior": 2.692873687534699e-17
+    }
+  },
+  "conformal_quantiles": {
+    "Burgers_Acoustic_Shock": 0.0029785046578041374,
+    "VibroAcoustic_Plate_TL": 0.0007416690015047481,
+    "Bragg_Mirror_Abeles_Refl": 0.003379150954556308,
+    "Optical_NLSE_Kerr_Pulse": 0.0038783739389413865,
+    "RayleighLamb_NDT_GroupVel": 0.020986345367377795,
+    "Helmholtz_Muffler_Atten": 0.07993124925630427
+  }
+}
